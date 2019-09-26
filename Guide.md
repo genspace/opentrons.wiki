@@ -99,9 +99,9 @@ Find the Raspberry Pi. It may very well be the Opentrons robot. Let’s say you 
 
 Most likely, the robot is running the ssh daemon called Dropbear. Connect to it using your command-line ssh client https://support.opentrons.com/en/articles/3203681-enabling-ssh-access-to-your-ot2
 
-curl -X POST 192.168.1.130:31950/server/ssh_keys\
+`curl -X POST 192.168.1.130:31950/server/ssh_keys\
 	-H "Content-Type: application/json"\
-	-d "{\"key\":\"ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC3qpwZBdHwKcUjR6NQHOmN0Vxv0lqIdoJlhoOZZkVjyq0O+gGt0oQQrV6nPox9dsiUuhGv9/D/QlNDuiMc9eGoodyK+3JiJY5ESl4NTxVaU1bfFetqNYAELyYrXUmFDZDhsp48z2xDkX1/6djyoaDzG4+O8/fmRatuqkv6CFE+aExg6qfluLCV0RMh70jVJQWqYc0/Dld4kd0+7xutxfcea4mTWfoHe5tPs1Y3A7ZST/cn1yJoV7+LXI8LgJ2FBrxuryXUhL/PU1eDnCkfDxFmzQ/7orAR9BjOJOXqkwzd4tz1xCxi0jG0cxV39FVEcqB1h0lZjtgj4pn9xfjpOyV7 origin@assmodeus\"}"
+	-d "{\"key\":\"ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC3qpwZBdHwKcUjR6NQHOmN0Vxv0lqIdoJlhoOZZkVjyq0O+gGt0oQQrV6nPox9dsiUuhGv9/D/QlNDuiMc9eGoodyK+3JiJY5ESl4NTxVaU1bfFetqNYAELyYrXUmFDZDhsp48z2xDkX1/6djyoaDzG4+O8/fmRatuqkv6CFE+aExg6qfluLCV0RMh70jVJQWqYc0/Dld4kd0+7xutxfcea4mTWfoHe5tPs1Y3A7ZST/cn1yJoV7+LXI8LgJ2FBrxuryXUhL/PU1eDnCkfDxFmzQ/7orAR9BjOJOXqkwzd4tz1xCxi0jG0cxV39FVEcqB1h0lZjtgj4pn9xfjpOyV7 origin@assmodeus\"}"`
 
 You’re logged into the Opentrons robot’s RaspberryPi. Some info:
 
@@ -131,21 +131,21 @@ Install an Ubuntu system, mine is a Virtualbox virtual machine: Xubuntu guest in
 
 pyenv: 
 
-sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
+`sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl git`
 
-curl https://pyenv.run | bash
+`curl https://pyenv.run | bash`
 
-pyenv install 3.6.4
+`pyenv install 3.6.4`
 
-nvm: curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+`nvm: curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
 
-node: nvm install lts/carbon
+`node: nvm install lts/carbon`
 
-yarn: curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+`yarn: curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
 
-echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+`echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
 
-sudo apt-get update && sudo apt-get install --no-install-recommends yarn
+`sudo apt-get update && sudo apt-get install --no-install-recommends yarn`
 
 errors when installing commitizen
 
