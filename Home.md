@@ -2,6 +2,8 @@ http://{ip-addr}:48888/tree
 
 [https://docs.opentrons.com](https://docs.opentrons.com/)
 
+https://support.opentrons.com/en/articles/2831465-using-the-ot-2-s-camera
+
 [https://support.opentrons.com/en/articles/1820148-how-to-adjust-the-ot-2-motor-speeds](https://support.opentrons.com/en/articles/1820148-how-to-adjust-the-ot-2-motor-speeds)
 
 [https://support.opentrons.com/en/articles/736734-ot-one-motor-speeds](https://support.opentrons.com/en/articles/736734-ot-one-motor-speeds)
