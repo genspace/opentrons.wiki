@@ -1,5 +1,3 @@
-http://{ip-addr}:48888/tree
-
 [https://docs.opentrons.com](https://docs.opentrons.com/)
 
 https://support.opentrons.com/en/articles/2831465-using-the-ot-2-s-camera
