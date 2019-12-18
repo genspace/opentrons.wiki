@@ -12,3 +12,5 @@ https://support.opentrons.com/en/articles/2831465-using-the-ot-2-s-camera
 
 [https://docs.opentrons.com/v1/api.html#robot](https://docs.opentrons.com/v1/api.html#robot)
 
+https://support.opentrons.com/en/articles/2519454-uploading-csvs-to-your-ot2-robot
+
