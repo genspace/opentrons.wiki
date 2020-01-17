@@ -2,6 +2,42 @@
 
 How to access audio out?
 
+ssh access?
+
+## Ideas
+
+Live stream
+
+Stepper-motor-based tone generation
+
+video camera add-on
+
+Accessing current read-out of the motor
+
+Fluorimeter
+
+Qbit tube pick-up tool
+
+UV LED on/off
+
+A/D converter code
+
+Adapt a common lab protocol (including readings) to the robot.
+
+How to directly calibrate labware from script running on Jupyter notebook.
+
+Manual control with a game controller.
+
+Computer-vision-based calibration
+
+Mounting a camera to the pipette. Lasers??!
+
+To send a binary file over a text channel use xxd.
+
+Writing a file in python.
+
+Converting binary data to base64. 
+
 ## Links
 
 https://docs.opentrons.com
