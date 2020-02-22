@@ -1,9 +1,3 @@
-## Questions
-
-How to access audio out?
-
-ssh access?
-
 ## Ideas
 
 Live stream
