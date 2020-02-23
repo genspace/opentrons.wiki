@@ -1,6 +1,6 @@
 ## Ideas
 
-Live stream
+Add Cell network connection through Arduino
 
 Stepper-motor-based tone generation
 
@@ -24,13 +24,9 @@ Manual control with a game controller.
 
 Computer-vision-based calibration
 
-Mounting a camera to the pipette. Lasers??!
+Mounting a camera to the pipette.
 
 To send a binary file over a text channel use xxd.
-
-Writing a file in python.
-
-Converting binary data to base64. 
 
 ## Links
 
