@@ -1,18 +1,16 @@
 ## Ideas
 
-Add Cell network connection through Arduino
+A (video) camera add-on on the pipette
+
+Add Cell network connection
 
 Stepper-motor-based tone generation
-
-video camera add-on
 
 Accessing current read-out of the motor
 
 Fluorimeter
 
 Qbit tube pick-up tool
-
-UV LED on/off
 
 A/D converter code
 
@@ -22,11 +20,7 @@ How to directly calibrate labware from script running on Jupyter notebook.
 
 Manual control with a game controller.
 
-Computer-vision-based calibration
-
-Mounting a camera to the pipette.
-
-To send a binary file over a text channel use xxd.
+Computer vision based calibration
 
 ## Links
 
