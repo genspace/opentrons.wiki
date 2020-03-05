@@ -14,3 +14,5 @@ User access levels?
 
 What is the robot gantry?
 
+[Upload csvs](https://support.opentrons.com/en/articles/2519454-uploading-csvs-to-your-ot2-robot) beyond scp? Jupyter or wget?
+
