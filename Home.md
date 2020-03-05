@@ -32,6 +32,8 @@ https://docs.opentrons.com/v1/api.html#robot
 
 https://support.opentrons.com/en/collections/493711-ot-2
 
+https://support.opentrons.com/en/articles/2741869-simulating-ot-2-protocols-on-your-computer
+
 https://support.opentrons.com/en/articles/2831465-using-the-ot-2-s-camera
 
 https://support.opentrons.com/en/articles/1820148-how-to-adjust-the-ot-2-motor-speeds
