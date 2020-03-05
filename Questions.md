@@ -11,3 +11,6 @@ What command line tools does it have access to?
 What additional Python libraries?
 
 User access levels?
+
+What is the robot gantry?
+
