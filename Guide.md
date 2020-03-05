@@ -348,6 +348,8 @@ errors when installing commitizen
 
 ## Appendix 
 
+To send a binary file over a text channel use xxd.
+
 Raspberry Pi normal initialization: config.txt modification for 800x480 HDMI screen
 
 ```
