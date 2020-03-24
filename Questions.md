@@ -1,5 +1,9 @@
 Best practices for continually running script? Cron?
 
+Standard size of pi sd cards?
+
+Custom images?
+
 How to access audio out or play sound?
 
 ssh access?
