@@ -1,10 +1,8 @@
 ## Ideas
 
-Always running script without systemd?
-
 A (video) camera add-on on the pipette
 
-Add Cell network connection
+Add cell network connection
 
 Stepper-motor-based tone generation
 
