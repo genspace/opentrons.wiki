@@ -1,5 +1,7 @@
 ## Ideas
 
+Always running script without systemd?
+
 A (video) camera add-on on the pipette
 
 Add Cell network connection
