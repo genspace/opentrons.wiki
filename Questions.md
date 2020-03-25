@@ -1,8 +1,8 @@
-Best practices for continually running script? Cron?
+Best practices for continually running script? Cron? systemd?
 
-Standard size of pi sd cards?
+Standard size of pi sd cards for roboy?
 
-Custom images?
+Custom sd images?
 
 How to access audio out or play sound?
 
