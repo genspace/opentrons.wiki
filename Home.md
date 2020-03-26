@@ -2,6 +2,8 @@
 
 A (video) camera add-on on the pipette
 
+Ros simulator?
+
 Add cell network connection
 
 Stepper-motor-based tone generation
