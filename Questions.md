@@ -1,3 +1,9 @@
+nohup
+
+install systemd from source
+
+buildroot opentrons github
+
 Best practices for continually running script? Cron? systemd?
 
 Standard size of pi sd cards for roboy?
