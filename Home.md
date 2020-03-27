@@ -84,3 +84,7 @@ https://support.opentrons.com/en/articles/736734-ot-one-motor-speeds
 
 https://support.opentrons.com/en/articles/736757-adjusting-the-speed-of-the-pipette-plunger
 
+https://support.opentrons.com/en/articles/3690659-copying-files-to-and-from-your-ot-2-with-scp
+
+https://support.opentrons.com/en/articles/3287453-connecting-to-your-ot-2-with-ssh
+
